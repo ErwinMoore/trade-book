@@ -1,0 +1,6 @@
+Date,Symbol,Volume,Executions,PnL,Status,Shared,Notes,Tags
+1 Dec 2026,ABCD,200,2,10.00,closed,,,sim
+1 Dec 2026,ABCD,200,2,10.00,closed,,,sim
+2 Dec 2026,EFGH,600,3,-12.00,closed,,,real money
+3 Dec 2026,IJKL,50,1,0.00,open,,,paper
+10 Nov 2026,MNOP,400,2,6.00,closed,,,

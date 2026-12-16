@@ -1,0 +1,3 @@
+Symbol,Side,Entry Price,Exit Price,Volume,Gross P&L,Commission,Net P&L,Open Datetime,Close Datetime,Notes,Tags
+SOUN,L,4.80,5.02,200,44.00,0.00,44.00,2026-12-04 09:33:00,2026-12-04 09:41:00,Took the first candle,opening drive
+BBAI,S,3.20,2.90,400,120.00,1.50,118.50,2026-12-04 10:12:00,2026-12-04 10:20:00,Short into the fail,

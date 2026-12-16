@@ -1,0 +1,14 @@
+node_modules
+.next
+.pglite
+.env
+.env.local
+*.log
+tsconfig.tsbuildinfo
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+data/
+uploads/

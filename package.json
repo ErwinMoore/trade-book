@@ -1,0 +1,29 @@
+{
+  "name": "trade-book",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/migrate.mjs && tsx scripts/import-history.ts",
+    "start": "next start",
+    "test": "tsx --test tests/**/*.test.ts",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "next": "^15.5.7",
+    "pg": "^8.16.3",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "@types/pg": "^8.15.6",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^15.5.7",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

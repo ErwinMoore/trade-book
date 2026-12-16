@@ -1,0 +1,5 @@
+Side,Symbol,Name,Order Price,Order Qty,Order Amount,Status,Filled@Avg Price,Order Time,Order Type,Time-in-Force,Session,Fill Qty,Fill Price,Fill Amount,Fill Time,Commission,Platform Fees,Settlement Fees,Total
+Buy,ACHR,Archer Aviation,8.40,150,"1,260.00",Filled,150@8.42,"Dec 2, 2026 07:46:10 ET",Limit,Day,RTH + Pre/Post-Mkt,100,8.40,840.00,"Dec 2, 2026 07:46:12 ET",0.00,0.50,0.02,0.52
+,,,,,,,,,,,,50,8.46,423.00,"Dec 2, 2026 07:46:13 ET",,,,
+Sell,ACHR,Archer Aviation,8.95,150,"1,342.50",Filled,150@8.95,"Dec 2, 2026 08:10:01 ET",Limit,Day,RTH + Pre/Post-Mkt,150,8.95,"1,342.50","Dec 2, 2026 08:10:04 ET",0.00,0.30,0.03,0.33
+Buy,NVDA,NVIDIA,140.00,10,"1,400.00",Cancelled,0@0,"Dec 2, 2026 10:00:00 ET",Limit,Day,Regular Trading Hours,0,,,,"Dec 2, 2026 10:00:00 ET",0,0,0,0
